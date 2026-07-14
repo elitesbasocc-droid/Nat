@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  font-family: "Poppins", Arial, sans-serif;
+}
+ 
+.container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+ 
+h1 {
+  color: #1565c0;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: Georgia, serif;
+}
+ 
+p {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: "Trebuchet MS", sans-serif;
+}
